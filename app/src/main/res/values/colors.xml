@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primaryColor">#A43857</color> <!-- Toolbar / Buttons: lighter maroon -->
+    <color name="primaryDarkColor">#8C1D40</color> <!-- Darker shade for status bar -->
+    <color name="accentColor">#F1C0C7</color> <!-- Peach highlight -->
+    <color name="backgroundColor">#F9E6E9</color> <!-- Light peach background -->
+    <color name="textPrimary">#3B0A1E</color> <!-- Dark maroon text -->
+    <color name="textSecondary">#8C1D40</color> <!-- Secondary text -->
+    <color name="inputBackground">#FFD9DE</color> <!-- Light peach input fields -->
+</resources>

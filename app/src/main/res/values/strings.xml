@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Vehicle Loan Calculator</string>
+    <string name="welcome_text">WELCOME!</string>
+    <string name="calculation_label">CALCULATION</string>
+    <string name="vehicle_price_hint">Vehicle Price (RM)</string>
+    <string name="down_payment_hint">Down Payment (RM)</string>
+    <string name="loan_period_hint">Loan Period (Years)</string>
+    <string name="interest_rate_hint">Interest Rate (%)</string>
+    <string name="calculate_button">CALCULATE</string>
+    <string name="loan_amount_output">Loan Amount: RM0.00</string>
+    <string name="total_interest_output">Total Interest: RM0.00</string>
+    <string name="total_payment_output">Total Payment: RM0.00</string>
+    <string name="monthly_payment_output">Monthly Payment: RM0.00</string>
+    <string name="about_title">About This App</string>
+    <string name="app_description">This Vehicle Loan Calculator app helps users calculate monthly payments, total interest, and total payment for vehicle loans. It is designed to be simple and user-friendly.</string>
+    <string name="developer_info">Developed by: Puteri Noor Tassnim Bt Abdul Mu\'iz, 2023837452, CDCS251\nVersion: 1.0</string>
+</resources>
